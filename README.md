@@ -14,14 +14,20 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <h3> My Services </h3>
-<p align="center">구글 앱스토어: QuitMate</p>
+
+<p align="center"><b>QuitMate</b> · 금연 습관 관리 앱</p>
+<p align="center">기획 · 프론트엔드 · 백엔드 · DB · 운영</p>
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.addictionNative.app"><img src="https://img.shields.io/badge/Google%20Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play"/></a>&nbsp;
+  <a href="https://apps.apple.com/app/quitmate/id6758267611"><img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store"/></a>&nbsp;
+  <a href="https://www.quitmate.co.kr"><img src="https://img.shields.io/badge/Website-quitmate.co.kr-2E7D32?style=for-the-badge" alt="QuitMate 홈페이지"/></a>&nbsp;
+  <a href="https://news.quitmate.co.kr"><img src="https://img.shields.io/badge/News-news.quitmate.co.kr-555555?style=for-the-badge" alt="QuitMate 뉴스"/></a>
+</p>
 
 
 <h3> My Informations</h3>
-<p align="center">개발자 이정현의 링크드인 : [https://www.linkedin.com/in/junghyun-lee-860ba522b/]</p>
-
-
-<p align="center">개발자 이정현의 블로그 : [https://akdl911215.tistory.com/]</p>
+<p align="center">개발자 이정현의 블로그 : <a href="https://akdl911215.tistory.com/">https://akdl911215.tistory.com/</a></p>
 
 
 
